@@ -1,7 +1,7 @@
 {
   "build": {
-    "value": "running",
-    "status": "neutral",
+    "value": "passing",
+    "status": "success",
     "source": "https://github.com/halil-pan/halyard-mail/actions/runs/46412720738"
   }
 }

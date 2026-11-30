@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "signature": {
+    "name": "HL",
+    "message": "open source",
+    "url": ""
+  },
+  "github": {
+    "repository": "halil-pan/halyard-mail",
+    "branch": "main",
+    "workflow": "pages.yml",
+    "workflowName": "CI and Pages"
+  },
+  "npm": {
+    "package": "",
+    "tag": "latest",
+    "label": "npm"
+  },
+  "license": {
+    "text": "MIT",
+    "url": ""
+  },
+  "extra": [],
+  "outputDir": ".badges",
+  "assetBaseUrl": "",
+  "markdownStyle": "github",
+  "palette": {
+    "light": {
+      "accent": "#0369A1",
+      "ink": "#075985",
+      "subtle": "#E9F6FF",
+      "onAccent": "#FFFFFF"
+    },
+    "dark": {
+      "accent": "#38BDF8",
+      "ink": "#C9EDFF",
+      "subtle": "#142E42",
+      "onAccent": "#082F49"
+    }
+  }
+}

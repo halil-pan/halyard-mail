@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Halyard 个人邮件信笺。用 Markdown 写信，保留自己的字体、排版与落款。">
+  <title>Halyard — 个人邮件信笺</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="Halyard 首页">Halyard<span class="wordmark-line" aria-hidden="true"></span><span class="wordmark-note">个人邮件信笺</span></a>
+    <a class="author-link" href="https://github.com/halil-pan" target="_blank" rel="noopener noreferrer">BY HL <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="page-tools" aria-label="导出邮件">
+      <p class="usage-hint">复制后粘贴到飞书正文；下载用于保存文件。</p>
+      <div class="export-actions">
+        <details class="export-menu" id="download-menu">
+          <summary class="button secondary"><span>下载</span><svg class="chevron" viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><path d="m5 7.5 5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="export-options">
+            <button type="button" data-download="html" disabled>邮件文件（HTML）</button>
+            <button type="button" data-download="text" disabled>纯文本（不含排版）</button>
+            <button type="button" data-download="markdown" disabled>Markdown 源文件</button>
+          </div>
+        </details>
+        <button class="button primary" id="copy-email" disabled>复制邮件</button>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="写信与预览">
+      <aside class="editor-panel" aria-label="编辑草稿">
+        <div class="editor-heading"><h2>写一封信</h2><span class="draft-label">本地草稿</span></div>
+        <form id="draft-form">
+          <div class="field"><label class="field-label" for="title">标题</label><input id="title" name="title" maxlength="500" autocomplete="off" required></div>
+          <details class="letter-settings">
+            <summary><span>副标题与署名</span><svg class="chevron" viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><path d="m5 7.5 5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="field"><label for="subtitle">副标题</label><input id="subtitle" name="subtitle" maxlength="500"></div>
+            <div class="field"><label for="signature">署名</label><input id="signature" name="signature" maxlength="500" aria-describedby="signature-hint"><p class="field-hint" id="signature-hint">显示在正文末尾，留空即可隐藏。</p></div>
+          </details>
+          <div class="markdown-heading"><label for="markdown">正文</label><span>MARKDOWN</span></div>
+          <textarea id="markdown" name="markdown" maxlength="60000" spellcheck="false" aria-describedby="draft-hint"></textarea>
+          <div class="editor-bottom"><span id="character-count">0 字</span><button id="download-markdown" type="button" class="text-button">保存 Markdown ↓</button></div>
+          <p id="draft-hint">修改后自动预览。草稿仅保存在此浏览器。</p>
+        </form>
+      </aside>
+
+      <div class="preview-panel">
+        <div class="preview-toolbar">
+          <div class="segmented theme-control" role="group" aria-label="邮件配色">
+            <button type="button" data-mode="light" aria-pressed="true">浅色</button>
+            <button type="button" data-mode="dark" aria-pressed="false">深色</button>
+            <button type="button" data-mode="auto" aria-pressed="false">跟随系统</button>
+          </div>
+          <div class="segmented device-control" role="group" aria-label="预览宽度">
+            <button type="button" data-device="desktop" aria-pressed="true" aria-label="桌面宽度预览"><svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true"><rect x="2.5" y="3" width="15" height="10" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M7 17h6M10 13v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span>桌面</span></button>
+            <button type="button" data-device="mobile" aria-pressed="false" aria-label="手机宽度预览"><svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true"><rect x="5" y="2" width="10" height="16" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="M9 15h2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span>手机</span></button>
+          </div>
+        </div>
+        <div class="envelope-bar"><span class="envelope-label">SUBJECT</span><span id="subject-preview">正在准备信笺…</span><span class="preview-stamp">PREVIEW</span></div>
+        <div class="preview-stage" id="preview-stage">
+          <iframe id="letter-preview" title="邮件正文预览" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+        </div>
+        <div class="preview-status"><span id="render-status" role="status" aria-live="polite">正在生成邮件…</span><span id="html-size"></span></div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <p><span class="footer-dot" aria-hidden="true"></span>Hampe 字体 · Harbor 排版 · Halyard 信笺</p>
+      <p>预览供排版参考。字体和自动暗黑效果以收件邮箱为准。</p>
+    </footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

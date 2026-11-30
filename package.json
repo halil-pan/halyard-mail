@@ -1,0 +1,31 @@
+{
+  "name": "halyard-mail",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal Markdown letters with Hampe typography and Harbor colors, built with Maizzle.",
+  "type": "module",
+  "license": "MIT",
+  "author": "halil-pan",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run build && npm test",
+    "sync:assets": "node scripts/sync-assets.mjs"
+  },
+  "dependencies": {
+    "@maizzle/framework": "6.4.1",
+    "cheerio": "1.1.2",
+    "markdown-it": "15.0.3",
+    "markdown-it-footnote": "4.0.0",
+    "markdown-it-task-lists": "2.1.1",
+    "shiki": "4.6.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

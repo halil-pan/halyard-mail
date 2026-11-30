@@ -1,0 +1,45 @@
+name: Halio badges
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_run:
+    workflows: ["CI and Pages"]
+    branches: ["main"]
+    types: [requested, in_progress, completed]
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: halio-badges
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: "main"
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Refresh SVGs from GitHub and npm
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .halio/runtime/bin/halio.mjs generate --config .halio/config.json
+      - name: Commit changed badges
+        env:
+          BADGE_DIRECTORY: ".badges"
+        run: |
+          git add -- "$BADGE_DIRECTORY"
+          if git diff --cached --quiet; then
+            echo "Badge values have not changed."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: refresh Halio badges [skip ci]'
+          git push

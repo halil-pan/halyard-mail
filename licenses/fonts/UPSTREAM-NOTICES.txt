@@ -1,0 +1,42 @@
+Copyright 2026 Hampe Font Project Contributors (integration and build system).
+
+Copyright 2026 Aniket Pawar (Goeist, Goeist Mono and Goeist Serif modifications and rounded outlines)
+
+Upstream Geist Sans, Geist Mono and Geist Serif copyright notices:
+Copyright (c) 2023 Vercel, in collaboration with basement.studio
+Copyright 2024, 2026 The Geist Project Authors (https://github.com/vercel/geist-font)
+
+Copyright (c) 2024-2026, Takushun Wu (https://github.com/takushun-wu/),
+with Reserved Font Name 'WenYuan Sans', '文渊黑体', 'WenYuan Serif', '文渊宋体', 'WenYuan Rounded', '文渊圆体'.
+
+Copyright 2010-2025 Adobe (http://www.adobe.com/), with Reserved Font
+Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States
+and/or other countries.
+
+Copyright 2021-2025 Tamcy (https://github.com/chiron-fonts/chiron-sung-hk).
+
+Copyright 2022-2025 Shanggu Fonts (https://github.com/GuiWonder/Shanggu).
+
+© 2007–2024 Adobe, But Ko, CMEX, Creative Commons Corporation, GlyphWiki & Night Koo.
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/). Noto is a trademark of Google Inc.
+
+Saudi Riyal Font © Emran Alhaddad - Used under SIL Open Font License 1.1
+
+Copyright 2024 The SN Pro Project Authors (https://github.com/supernotes/sn-pro)
+
+Additional notice preserved from the upstream font metadata:
+Copyright (c) 2024-2026, Takushun Wu (https://github.com/takushun-wu/), with Reserved Font Name 'WenYuan Rounded', '文源圆体'. This font set contains glyphs from other fonts, the original authors of which own the copyright of the corresponding glyphs. For details, please refer to the license file attached to this font set.
+
+Hampe Mono 0.2.0 and later: Maple Mono 7.9 NF CN custom build.
+Copyright 2022 The Maple Mono Project Authors (https://github.com/subframe7536/maple-font).
+Copyright © 2018—2022 Cyano Hao (Resource Han Rounded).
+Portions © 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Copyright (c) 2014, Ryan L McIntyre (https://ryanlmcintyre.com).
+
+Maple source commit: 1de515664bd67c29787512b155317104029d4a57 (v7 branch).
+CN input: upstream cn-base-static.zip; archive and checksums are pinned in sources.lock.json.
+The requested Nerd Fonts setting is 3.4.0, with use_font_patcher=false.
+The official V7 builder uses its bundled MapleMono-NF-Base.ttf on this path; it does not invoke or download the 3.4.0 patcher.
+Original upstream licenses are bundled in licenses/MapleMono-OFL.txt,
+licenses/ResourceHanRounded-LICENSE.md and licenses/NerdFonts-LICENSE.txt.

@@ -1,0 +1,17 @@
+{
+  "name": "halio-badges",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ocean-blue README badges. One renderer for humans, agents and the web.",
+  "type": "module",
+  "bin": { "halio-badges": "bin/halio.mjs" },
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "generate": "node bin/halio.mjs generate --config halio.config.json",
+    "preview": "node scripts/serve.mjs"
+  },
+  "license": "MIT"
+}

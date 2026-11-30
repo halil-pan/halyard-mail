@@ -1,0 +1,49 @@
+{
+  "description": "Local snapshots; normal builds do not read sibling projects.",
+  "hampe": {
+    "repository": "https://github.com/halil-pan/hampe-font",
+    "version": "0.2.0-preview.1",
+    "revision": "a056ff56ff01135912f3f6b5b6602633cfdb9f76",
+    "workingTreeModified": true
+  },
+  "harbor": {
+    "repository": "https://github.com/halil-pan/harbor-theme",
+    "version": "0.1.0",
+    "revision": "b90f3cc436414f15a2561883db16c98059896584",
+    "workingTreeModified": false
+  },
+  "files": [
+    {
+      "path": "public/fonts/HampeSans-Regular.woff2",
+      "sha256": "ca86af753412bb6dd015093460e0d9bca90d3692172a64d4f257748be266f4ba"
+    },
+    {
+      "path": "public/fonts/HampeSans-Bold.woff2",
+      "sha256": "a039018b321be5dc8e2d521a6710e33ea8f45f806982f326e6a6134ced24591b"
+    },
+    {
+      "path": "public/fonts/HampeMono-Regular.woff2",
+      "sha256": "68b3430aee40e10093d2a92287f15547b7064925bd7acb1902bcdc9bb72c8f8e"
+    },
+    {
+      "path": "public/fonts/HampeMono-Bold.woff2",
+      "sha256": "8e1815116f3f557c41bc140664a44485dd40458e0846ee2b32ccec8473167c25"
+    },
+    {
+      "path": "vendor/harbor/palettes.mjs",
+      "sha256": "73e59d219423ab41e83cd7be5c892ea6eb9ff6e2ca26c6f9b939fded0ec34842"
+    },
+    {
+      "path": "vendor/harbor/harbor-light.json",
+      "sha256": "45f0c0f70b180c8735d85ea080f17fd75d38e0ec90753ab02cf8b0433eecf67c"
+    },
+    {
+      "path": "vendor/harbor/harbor-dark.json",
+      "sha256": "c64d2c5875fc401ad26aac8a13835a27aa2122e36ccc33422d5e51eeb1ead45f"
+    },
+    {
+      "path": "licenses/Harbor-MIT.txt",
+      "sha256": "95d07c35e9c0e7bcd33db236f1f996e40fd0a7e8ffa8f7d8736e0b3864d72699"
+    }
+  ]
+}

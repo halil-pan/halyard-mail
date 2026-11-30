@@ -1,6 +1,6 @@
 {
   "build": {
-    "value": "running",
+    "value": "queued",
     "status": "neutral",
     "source": "https://github.com/halil-pan/halyard-mail/actions/runs/46413180627"
   }
